@@ -3,23 +3,9 @@
 # dependencies
 node_modules/
 
-# Expo
-.expo/
+# Build output
 dist/
-web-build/
-expo-env.d.ts
-
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
+.expo/
 
 # debug
 npm-debug.*
@@ -38,6 +24,8 @@ yarn-error.*
 
 example
 
-# generated native folders
-/ios
-/android
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+.idea/
